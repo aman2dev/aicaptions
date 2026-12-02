@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/api/fonts/Montserrat-ExtraBold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/api/fonts/Inter-Bold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  src: url('/api/fonts/Poppins-Bold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Anton';
+  src: url('/api/fonts/Anton-Regular.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Oswald';
+  src: url('/api/fonts/Oswald-Bold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('/api/fonts/Roboto-Bold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/api/fonts/PlayfairDisplay-Bold.ttf') format('truetype');
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+@keyframes wordPop {
+  0% {
+    transform: scale(0.86);
+  }
+  50% {
+    transform: scale(1.13);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes blastBounce {
+  0% {
+    transform: scale(0.82) translateY(4px);
+  }
+  55% {
+    transform: scale(1.14) translateY(-2px);
+  }
+  100% {
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-word-pop {
+  animation: wordPop 160ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-blast-bounce {
+  animation: blastBounce 180ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.shimmer-canvas {
+  background: linear-gradient(90deg, #e5e5e5 0%, #ededed 35%, #dfdfdf 50%, #ededed 65%, #e5e5e5 100%);
+  background-size: 200% 100%;
+  animation: shimmer 2.4s infinite linear;
+}
+
