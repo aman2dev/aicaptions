@@ -1,0 +1,11 @@
+node_modules/
+.turbo/
+dist/
+.venv/
+__pycache__/
+*.pyc
+apps/api/models/
+apps/api/uploads/
+apps/api/exports/
+.DS_Store
+
